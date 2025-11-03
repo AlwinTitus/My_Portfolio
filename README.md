@@ -3,7 +3,8 @@
 
 This repository contains the complete source code for my personal portfolio website. It's a static site built from scratch to showcase my projects, skills, and journey as an aspiring AI engineer.
 
- ✨ [**View the Live Website Here!**]([https://alwin-titus-portfolio.netlify.app](https://curious-semolina-833a77.netlify.app))
+ ✨ [**View the Live Website Here!**]
+ ([https://alwin-titus-portfolio.netlify.app](https://curious-semolina-833a77.netlify.app))
 ---
 
  1. 🚀 Features
@@ -32,6 +33,7 @@ The "AI" in the chatbot and robot guide is custom, hard-coded logic I wrote to s
 
  3. 📁 How to Use
 
-To see the website, just visit the [live demo link]([https://alwin-titus-portfolio.netlify.app](https://curious-semolina-833a77.netlify.app)) posted above.
+To see the website, just visit
+[live demo link]([https://alwin-titus-portfolio.netlify.app](https://curious-semolina-833a77.netlify.app)) posted above.
 
 To explore the code, you can download this repository and open the `index.html` file in your browser. All code, styling, and logic are contained within that single file.
